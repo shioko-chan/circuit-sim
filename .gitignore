@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.raw
+*.log
+*.vcd
+*.vvp
+results/
+models/
+.env

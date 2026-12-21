@@ -1,0 +1,2 @@
+numpy>=1.26
+spicelib>=1.6.4

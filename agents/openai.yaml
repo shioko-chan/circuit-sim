@@ -1,0 +1,4 @@
+interface:
+  display_name: "电路仿真与波形分析"
+  short_description: "用本机工具仿真模拟电路和数字逻辑，分析波形、裕量与失效工况"
+  default_prompt: "使用 $circuit-sim 仿真当前电路，报告最差工况、模型假设和需要实测的风险。"

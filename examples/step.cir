@@ -1,0 +1,8 @@
+RC source impedance and load step
+V1 src 0 3.3
+Rsrc src rail @r@
+Cbulk rail 0 @c@
+Iload rail 0 PWL(0 0 100u 0 101u @amps@ 700u @amps@ 701u 0)
+.save v(rail)
+.tran 1u 1m 0 1u
+.end

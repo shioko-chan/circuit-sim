@@ -1,0 +1,36 @@
+{
+  "title": "RC load-step regression",
+  "scope": "Linear source only. Deliberate high-resistance fault.",
+  "template": "step.cir",
+  "params": {
+    "r": 0.2,
+    "c": 0.0001,
+    "amps": 0.5
+  },
+  "sweep": {
+    "c": [
+      0.00008,
+      0.00012
+    ]
+  },
+  "cases": {
+    "normal": {},
+    "fault": {
+      "r": 1
+    }
+  },
+  "stop_s": 0.001,
+  "checks": [
+    {
+      "name": "rail V",
+      "signal": "v(rail)",
+      "window_s": [
+        0.0001,
+        0.001
+      ],
+      "min": 3,
+      "max": 3.6,
+      "source": "Example design target, not a universal threshold"
+    }
+  ]
+}
